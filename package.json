@@ -1,0 +1,33 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "allureReporting": "npx playwright test --grep @Web --reporter=line,allure-playwright",
+    "regression": "npx plawright test",
+    "webTests": "npx playwright test --grep @Web",
+    "firefoxNewConfig": "npx playwright test WebApiTestPart1_Refactor.spec.js --headed --config playwright.config1.js --project=firefox",
+    "test": "cucumber-js features/ --exit --format progress --format allure-cucumberjs/reporter",
+    "report:generate": "allure generate allure-results --clean",
+    "report:open": "allure open allure-report",
+    "test:report": "npm test && npm run report:generate && npm run report:open",
+    "report": "allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.1.1",
+    "allure-commandline": "^2.46.2",
+    "allure-cucumberjs": "^3.16.0",
+    "allure-playwright": "^3.15.0",
+    "exceljs": "^4.4.0",
+    "typescript": "^7.0.2"
+  }
+}
