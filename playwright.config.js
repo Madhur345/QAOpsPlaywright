@@ -24,7 +24,7 @@ const config =({
     
     //browserName : 'chromium',
     channel : 'chrome',
-    headless : false,
+    headless : true,
     actionTimeout : 10 * 1000,
     //navigationTimeout : 60 * 1000,
     screenshot: 'on',
